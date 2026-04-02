@@ -138,6 +138,7 @@ include_directories(
 add_executable(talker src/talker.cpp)
 add_executable(listener src/listener.cpp)
 add_executable(gps_talker src/gps_talker.cpp)
+add_executable(gps_listener src/gps_listener.cpp)
 ## Rename C++ executable without prefix
 ## The above recommended prefix causes long target names, the following renames the
 ## target back to the shorter version for ease of user use
@@ -158,7 +159,9 @@ target_link_libraries(listener
 target_link_libraries(gps_talker
   ${catkin_LIBRARIES}
 )
-
+target_link_libraries(gps_listener
+  ${catkin_LIBRARIES}
+)
 #############
 ## Install ##
 #############

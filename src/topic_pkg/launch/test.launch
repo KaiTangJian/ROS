@@ -1,0 +1,5 @@
+<launch>
+    <node pkg="topic_pkg" type="gps_talker" name="gps_talker" />
+    <node pkg="topic_pkg" type="gps_listener" name="gps_listener" output="screen"/>
+
+</launch>
